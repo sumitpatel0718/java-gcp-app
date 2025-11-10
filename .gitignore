@@ -1,0 +1,52 @@
+# Maven
+target/
+*.jar
+*.war
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
+*.releaseBackup.properties
+release-pom.xml
+release.xml
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+*.vscode
+.vscode
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Build
+build/
+.gradle
+node_modules/
+
+# Environment
+.env
+.env.local
+
+# Application
+.DS_Store
+*.pid
+*.seed

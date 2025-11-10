@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - GCP Java App</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background-color: rgba(0, 0, 0, 0.3);
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        header nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        header h1 {
+            font-size: 28px;
+            font-weight: 600;
+        }
+
+        header nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 16px;
+            transition: opacity 0.3s;
+        }
+
+        header nav a:hover {
+            opacity: 0.8;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            padding: 50px;
+            max-width: 600px;
+            width: 100%;
+        }
+
+        .container h2 {
+            color: #667eea;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .container p {
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+
+        .feature-list {
+            margin: 30px 0;
+            padding-left: 20px;
+        }
+
+        .feature-list li {
+            color: #666;
+            margin-bottom: 10px;
+            list-style: none;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        .feature-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .tech-stack {
+            background: #f5f7fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .tech-stack h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+
+        .tech-badge {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+            margin: 5px;
+        }
+
+        a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: rgba(0, 0, 0, 0.3);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>🚀 GCP Java App</h1>
+            <div>
+                <a href="/">Home</a>
+                <a href="/about">About</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>About This Application</h2>
+            
+            <p>
+                This is a simple yet elegant Java web application built with <strong>Spring Boot</strong> 
+                and designed to be deployed on <strong>Google Cloud Platform (GCP)</strong>.
+            </p>
+
+            <p>
+                The application demonstrates best practices for cloud-native Java applications with 
+                a modern, responsive user interface.
+            </p>
+
+            <h3 style="color: #667eea; margin-top: 30px; margin-bottom: 15px;">Features</h3>
+            <ul class="feature-list">
+                <li>Modern and responsive web interface</li>
+                <li>Built with Spring Boot 3.2</li>
+                <li>Thymeleaf templating engine</li>
+                <li>RESTful API endpoints</li>
+                <li>Docker-ready for containerization</li>
+                <li>GCP deployment ready</li>
+            </ul>
+
+            <div class="tech-stack">
+                <h3>Technology Stack</h3>
+                <div>
+                    <span class="tech-badge">Java 17</span>
+                    <span class="tech-badge">Spring Boot 3.2</span>
+                    <span class="tech-badge">Thymeleaf</span>
+                    <span class="tech-badge">Maven</span>
+                    <span class="tech-badge">HTML5/CSS3</span>
+                </div>
+            </div>
+
+            <p style="margin-top: 30px;">
+                For more information about deploying to GCP, visit the 
+                <a href="https://cloud.google.com/docs" target="_blank">GCP Documentation</a>.
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 GCP Java Application. Deployed with ❤️</p>
+    </footer>
+</body>
+</html>
